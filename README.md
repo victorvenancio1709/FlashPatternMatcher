@@ -1,5 +1,8 @@
 # FlashPatternMatcher
-Game Overview: “Flash Pattern Matcher” is a fast-paced memory and reflex game where players must recall and replicate a series of randomly generated 10-bit LED patterns before a master clock runs out. The system flashes a pattern on the LEDs for a brief memorization phase, then goes dark. The player uses the 10 slide switches to recreate the pattern and presses a submit button. Correct answers immediately trigger the next pattern, allowing the player to complete as many rounds as possible within the total game time. The game tests short-term memory and precision under the pressure of a global countdown.
+This is a verilog project that develops a fast-paced memory and reflex game where players must recall and replicate a series of randomly generated 10-bit LED patterns before a clock runs out.
+
+Overview
+The system flashes a pattern on the LEDs for a brief memorization phase, then goes dark. The player uses the 10 slide switches to recreate the pattern and presses a submit button. Correct answers immediately trigger the next pattern, allowing the player to complete as many rounds as possible within the total game time. The game tests short-term memory and precision under the pressure of a global countdown.
 
 Core Features and Requirements Coverage:
 
@@ -15,3 +18,16 @@ Level 1 (Easy): 60-second Total Game Timer. 3 seconds to memorize the pattern pe
 Level 2 (Medium): 45-second Total Game Timer. 2 seconds to memorize the pattern per round.
 Level 3 (Hard): 30-second Total Game Timer. 1 second to memorize the pattern per round.
 Game Logic Summary: Upon login, the global countdown begins. The state machine transitions to the MEMORIZE state, using the LFSR to generate and display a pattern. After the memorization timer triggers, the system enters the INPUT state. The player adjusts the switches and presses submit. If switches == target_pattern, the score increments, and the state machine immediately loops back to MEMORIZE for a new pattern. If incorrect, the system enters a PENALTY state, ignoring inputs for a few seconds before allowing another attempt. The game ends and returns to the menu when the global timer reaches zero.
+
+My Contributions
+Implemented the sand accumulation algorithm used for alarm generation.
+
+Verified the application's behavior through functional testing and debugging.
+
+Authored the technical documentation and user manual for the project
+
+Collaborated with a multidisciplinary engineering team on a BP-sponsored senior capstone project.
+
+Technologies
+
+Python Streamlit NumPy Pandas Scikit-Learn Jupyter Notebook
