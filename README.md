@@ -19,7 +19,7 @@ Flash Pattern Matcher is a memory and reflex game implemented on the Intel DE0-C
 
 ### Software
 
--Verilog
+- Verilog
 
 ### Hardware
 
