@@ -34,3 +34,8 @@ My Contributions to this project were to develop the game's FSM and the top veri
 
 - User Manual (UserManual_ElectricBugaloo.pdf)
 - Design Document (DesignDocument_ElectricBugaloo.pdf)
+
+## Videos
+
+- [Presentation](https://1drv.ms/v/c/4b1bf38c88435a6d/IQA5hnCKV3zwQauoOj2K0x9YAZnLpe9W0z_-TdbJSuyopu4?e=JpbPya)
+- [Demonstration](https://drive.google.com/file/d/1rsnwzx_ce7sVm7Y996I0xKETXAT0S2v1/view)
