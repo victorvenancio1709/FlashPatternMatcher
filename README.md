@@ -2,6 +2,7 @@
 This is a verilog project that develops a fast-paced memory and reflex game where players must recall and replicate a series of randomly generated 10-bit LED patterns before a clock runs out.
 
 Overview
+
 The system flashes a pattern on the LEDs for a brief memorization phase, then goes dark. The player uses the 10 slide switches to recreate the pattern and presses a submit button. Correct answers immediately trigger the next pattern, allowing the player to complete as many rounds as possible within the total game time. The game tests short-term memory and precision under the pressure of a global countdown.
 
 Core Features and Requirements Coverage:
