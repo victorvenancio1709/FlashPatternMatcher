@@ -19,15 +19,8 @@ Level 2 (Medium): 45-second Total Game Timer. 2 seconds to memorize the pattern 
 Level 3 (Hard): 30-second Total Game Timer. 1 second to memorize the pattern per round.
 Game Logic Summary: Upon login, the global countdown begins. The state machine transitions to the MEMORIZE state, using the LFSR to generate and display a pattern. After the memorization timer triggers, the system enters the INPUT state. The player adjusts the switches and presses submit. If switches == target_pattern, the score increments, and the state machine immediately loops back to MEMORIZE for a new pattern. If incorrect, the system enters a PENALTY state, ignoring inputs for a few seconds before allowing another attempt. The game ends and returns to the menu when the global timer reaches zero.
 
-My Contributions
-Implemented the sand accumulation algorithm used for alarm generation.
-
-Verified the application's behavior through functional testing and debugging.
-
-Authored the technical documentation and user manual for the project
-
-Collaborated with a multidisciplinary engineering team on a BP-sponsored senior capstone project.
+My Contributions to this project were to develop the game's FSM and the top verilog module of the program.
 
 Technologies
 
-Python Streamlit NumPy Pandas Scikit-Learn Jupyter Notebook
+Verilog, FPGA board
