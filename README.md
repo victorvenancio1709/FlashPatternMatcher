@@ -30,3 +30,7 @@ Flash Pattern Matcher is a memory and reflex game implemented on the Intel DE0-C
 
 My Contributions to this project were to develop the game's FSM and the top verilog module of the program.
 
+## Documentation
+
+- User Manual (UserManual_ElectricBugaloo.pdf)
+- Design Document (DesignDocument_ElectricBugaloo.pdf)
