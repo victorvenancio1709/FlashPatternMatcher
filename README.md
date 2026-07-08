@@ -17,16 +17,18 @@ Flash Pattern Matcher is a memory and reflex game implemented on the Intel DE0-C
 
 ## Technologies
 
-### Software
+### Languages
 
-- Verilog
+- Verilog HDL
+
+### Development Tools
+
+- Intel Quartus Prime
+- ModelSim
 
 ### Hardware
 
 - Intel DE0-CV FPGA
-- Verilog HDL
-- Quartus Prime
-- ModelSim
 
 My Contributions to this project were to develop the game's FSM and the top verilog module of the program.
 
