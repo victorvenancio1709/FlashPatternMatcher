@@ -17,11 +17,11 @@ Flash Pattern Matcher is a memory and reflex game implemented on the Intel DE0-C
 
 ## Technologies
 
-# Software
+### Software
 
 -Verilog
 
-# Hardware
+### Hardware
 
 - Intel DE0-CV FPGA
 - Verilog HDL
